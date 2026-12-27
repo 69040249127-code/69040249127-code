@@ -1,43 +1,51 @@
-<h1 align="center">🎮 Hi, I'm Songpol!</h1>
+<div align="center">
 
-<h3 align="center">🎮 Gamer | 💻 Computer Science Student | 🧑‍💻 Beginner Developer</h3>
+# 🎮 Hi, I'm Songpol!
 
-<p align="center">
-  Welcome to my GitHub Profile!
-</p>
+### 💜 GAMER | 💻 COMPUTER SCIENCE STUDENT | 🧑‍💻 DEVELOPER
+
+**Welcome to my Gaming & Coding World!**
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## 👾 ABOUT ME
 
-- 🎓 I'm a Computer Science student.
-- 🎮 I love playing video games.
-- 💻 I'm interested in programming and technology.
-- 🕹️ I enjoy entertaining my audience through gaming.
-- 🌱 I'm currently learning new programming skills.
+- 🎓 Computer Science Student
+- 🎮 Passionate about Gaming
+- 💻 Interested in Programming & Technology
+- 🎥 Gaming Content Creator
+- 🌱 Always Learning New Things
 
-## 🛠️ Languages & Tools
+## ⚡ LANGUAGES & TOOLS
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,python,c,git,github,vscode" />
-</p>
+<div align="center">
 
-## 🎯 My Interests
+<img src="https://skillicons.dev/icons?i=html,css,python,c,git,github,vscode&theme=dark" />
 
-- 🎮 Gaming
+</div>
+
+## 🎯 MY INTERESTS
+
+- 🎮 Video Games
 - 💻 Programming
 - 🌐 Web Development
 - 🔐 Cybersecurity
-- 🎥 Gaming Content Creator
+- 🎥 Gaming Content Creation
 
-## 📊 GitHub Stats
+## 📊 GITHUB STATS
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
-</p>
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=69040249127-code&show_icons=true&theme=midnight-purple&hide_border=true" />
+
+</div>
 
 ---
 
-<p align="center">
-  🎮 Keep Playing | 💻 Keep Coding | 🚀 Keep Learning
-</p>
+<div align="center">
+
+### 💜 KEEP PLAYING | KEEP CODING | KEEP LEARNING
+
+</div>
