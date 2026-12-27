@@ -1,59 +1,45 @@
-<!-- ================= HEADER ================= -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12002b,50:5b21b6,100:a855f7&height=220&section=header&text=SONGPOL&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=GAMING%20%7C%20CODING%20%7C%20LEARNING&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:4c1d95,100:a855f7&height=230&section=header&text=SONGPOL&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=GAMING%20%7C%20CODING%20%7C%20LEARNING&descAlignY=60&descSize=18" width="100%"/>
 
-<br>
+<img src="./e719b191-35f4-4620-a677-b79abdf7efe1.png" width="190" alt="Songpol Profile"/>
 
-<!-- PROFILE PHOTO -->
+# 👋 Hi, I'm Songpol!
 
-<img src="./profile.jpg" width="180" alt="Songpol Profile Picture"/>
+### 💜 Gamer | Computer Science Student | Developer
 
-<h1>👋 Hi, I'm Songpol!</h1>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Gamer+%F0%9F%8E%AE;Beginner+Developer;Gaming+Content+Creator" />
-
-<p>
-💜 Gamer | 💻 Computer Science Student | 🎮 Content Creator
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Gaming+is+my+passion!;Learning+Programming+Every+Day!;Keep+Playing+Keep+Coding!" />
 
 </div>
 
 ---
 
-<!-- ABOUT ME -->
-
-## 👨‍💻 About Me | เกี่ยวกับฉัน
+## 👨‍💻 เกี่ยวกับผม | About Me
 
 สวัสดีครับ ผมชื่อ **ทรงพล คำภูมี (Songpol)**
 
-เป็นนักศึกษาสาขาวิทยาการคอมพิวเตอร์ (Computer Science)
+ผมเป็นนักศึกษาสาขาวิทยาการคอมพิวเตอร์
 
-ผมชื่นชอบเทคโนโลยี คอมพิวเตอร์ การเขียนโปรแกรม และการเล่นเกม
+ชื่นชอบเทคโนโลยี คอมพิวเตอร์ การเขียนโปรแกรม และการเล่นเกม
 
-เป้าหมายของผมคือการพัฒนาความสามารถของตัวเอง เรียนรู้เทคโนโลยีใหม่ ๆ และสร้างผลงานที่น่าสนใจ
+ผมกำลังเรียนรู้และพัฒนาทักษะของตัวเอง เพื่อก้าวไปสู่การเป็นนักพัฒนาที่ดีในอนาคต
 
-**A little about me:**
-
-- 🇹🇭 Name: Songpol (ทรงพล)
-- 🎓 Major: Computer Science
-- 🎮 Hobby: Playing Video Games
-- 💻 Interest: Programming & Technology
-- 🎥 Dream: Gaming Content Creator
-- 🌱 Currently Learning: Programming
+- 🇹🇭 ชื่อ: ทรงพล คำภูมี
+- 🎓 สาขา: วิทยาการคอมพิวเตอร์
+- 🎮 งานอดิเรก: เล่นเกม
+- 💻 ความสนใจ: Programming
+- 🎥 ความฝัน: Gaming Content Creator
+- 🌱 กำลังเรียนรู้: Web Development
 
 ---
-
-<!-- GAMING -->
 
 ## 🎮 Gaming Zone
 
 <div align="center">
 
-<img src="https://media.giphy.com/media/11KzOet1ElBDz2/giphy.gif" width="280"/>
+<img src="https://media.giphy.com/media/11KzOet1ElBDz2/giphy.gif" width="300"/>
 
-### PLAY GAMES • HAVE FUN • REPEAT
+### GAME • FUN • ENTERTAIN
 
 ชอบเล่นเกมและสร้างความสนุกให้กับผู้ชม
 
@@ -61,21 +47,25 @@
 
 ---
 
-<!-- SKILLS -->
-
-## 🛠️ Languages & Tools
+## 💻 Programming Languages
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,python,c,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,python,c&theme=dark"/>
+
+</div>
+
+## 🛠️ Tools I Use
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
 
 </div>
 
 ---
 
-<!-- INTERESTS -->
-
-## 🎯 My Interests | สิ่งที่สนใจ
+## 🎯 My Interests
 
 | Category | Interest |
 |:---|:---|
@@ -83,38 +73,32 @@
 | 💻 Programming | Coding |
 | 🌐 Web Development | HTML / CSS |
 | 🔐 Cybersecurity | Computer Security |
-| 🎥 Content Creator | Gaming Videos |
+| 🎥 Creator | Gaming Content |
 | 🚀 Technology | New Technologies |
 
 ---
-
-<!-- GITHUB STATS -->
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=69040249127-code&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=A855F7&text_color=FFFFFF"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=69040249127-code&show_icons=true&theme=midnight-purple&hide_border=true"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=69040249127-code&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=FFFFFF"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=69040249127-code&layout=compact&theme=midnight-purple&hide_border=true"/>
 
 </div>
 
 ---
 
-<!-- CONTRIBUTION -->
-
-## 🔥 GitHub Contribution
+## 🔥 Contribution Streak
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=69040249127-code&theme=midnight-purple&hide_border=true&background=0D1117"/>
+<img src="https://streak-stats.demolab.com?user=69040249127-code&theme=midnight-purple&hide_border=true"/>
 
 </div>
 
 ---
-
-<!-- TROPHIES -->
 
 ## 🏆 GitHub Trophies
 
@@ -126,13 +110,11 @@
 
 ---
 
-<!-- FOOTER -->
-
 <div align="center">
 
 ### 💜 THANK YOU FOR VISITING MY PROFILE!
 
-**ขอบคุณที่เข้ามาเยี่ยมชม GitHub ของผมครับ**
+ขอบคุณที่เข้ามาเยี่ยมชม GitHub ของผมครับ
 
 🎮 KEEP PLAYING
 
@@ -140,6 +122,6 @@
 
 🚀 KEEP LEARNING
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12002b,50:5b21b6,100:a855f7&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:4c1d95,100:a855f7&height=130&section=footer" width="100%"/>
 
 </div>
